@@ -1426,3 +1426,7 @@ If this repo helped you, consider:
 ![Last Commit](https://img.shields.io/github/last-commit/murataslan1/cursor-ai-tips?style=flat-square)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
