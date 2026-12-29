@@ -4,9 +4,6 @@
 
 # 🚀 Cursor AI Tips & Tricks
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **The Ultimate Guide to AI-Assisted Development in 2026**
 
 [![GitHub stars](https://img.shields.io/github/stars/murataslan1/cursor-ai-tips?style=for-the-badge&logo=github&color=yellow)](https://github.com/murataslan1/cursor-ai-tips/stargazers)
